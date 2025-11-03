@@ -185,22 +185,13 @@ Ce projet n'a pas de licence définie. Ajouter une licence (ex : MIT) si vous so
 - Projet créé pour le TP d'architecture des composants. Ajouter ici votre nom si vous le souhaitez.
 
 ## Captures d'écran
-
-Pour documenter visuellement l'application, ajoutez vos captures d'écran dans un dossier `public/screenshots` (ou `docs/images`). Nommez-les de manière descriptive, par exemple `comptes-list.png`, `create-compte.png`, `transactions-list.png`.
-
-Exemples d'inclusion dans ce `README.md` :
-
-```markdown
-![Liste des comptes](public/screenshots/Tp15-1.png)
-
-![Formulaire création compte](public/screenshots/tp15-2.png)
-
-![Formulaire création transaction](public/screenshots/tp15-3.png)
-
-![Liste des transactions](public/screenshots/tp15-4.png)
-```
+<img width="1663" height="927" alt="Tp15-1" src="https://github.com/user-attachments/assets/1951de07-8fa3-4667-97e6-3bec27a668c2" />
+<img width="1119" height="692" alt="tp15-2" src="https://github.com/user-attachments/assets/b7d3b66b-438a-4657-96a5-0ddbe65e81e1" />
+<img width="931" height="577" alt="tp15-3" src="https://github.com/user-attachments/assets/884225d9-2ca2-4f55-8208-99d90f067299" />
+<img width="1672" height="919" alt="tp15-4" src="https://github.com/user-attachments/assets/344d004d-3700-4564-98b2-e873ac20d6b2" />
 
 ## Démo
-![Demonstration](public/demo/demo.mp4)
+https://github.com/user-attachments/assets/578213b2-9071-480a-8e88-230baf5e10a4
+
 
 
